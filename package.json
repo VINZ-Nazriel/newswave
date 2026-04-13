@@ -1,0 +1,17 @@
+{
+  "name": "newswave-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "daisyui": "^5.5.19",
+    "nuxt": "^3.12.4"
+  }
+}
